@@ -47,7 +47,7 @@ You can run any module on its own. Most people use the spoofer once after a ban,
 6. **🎮 Launch Warframe** and open the menu with `Insert`
 
 <p align="center">
-  <a href="https://share.google/lu01srR4VFUDlMBIP"><img src="button.svg" alt="Begin setup" height="46"></a>
+  <a href="https://share.google/Q3seEPWYC1vssKOT5"><img src="button.svg" alt="Begin setup" height="46"></a>
 </p>
 
 > **⚠️ Tip:** spoof first, reboot, then log in. Doing it in the other order leaves the old fingerprint active.
