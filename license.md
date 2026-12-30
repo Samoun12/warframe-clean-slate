@@ -297,7 +297,7 @@ not a permanent unban.
 | **License** | Shared under the MIT License |
 | **Instructions** | the button in the Quick Start section |
 
-*Updated 2026-12-29 · Shared under the MIT License*
+*Updated 2026-12-30 · Shared under the MIT License*
 
 
-Updated 2026-12-29.
+Updated 2026-12-30.
